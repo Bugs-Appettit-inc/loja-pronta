@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loja Discord Pronta — bot de vendas com Pix e entrega automática</title>
+<meta name="description" content="Sua loja no Discord pronta e funcionando: produtos, Pix automático na sua conta, entrega por DM, ticket e anti-raid. Setup feito pra você + bot hospedado 24/7.">
+<style>
+  :root{--bg:#0b0e1a;--card:#151a2e;--txt:#eef1ff;--mut:#9aa3c7;--acc:#5865f2;--ok:#23a55a}
+  *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55}
+  .wrap{max-width:960px;margin:0 auto;padding:24px 20px 64px}
+  header{padding:56px 0 24px;text-align:center}
+  h1{font-size:clamp(28px,5vw,44px);margin:0 0 12px;line-height:1.15}
+  .sub{color:var(--mut);font-size:18px;max-width:640px;margin:0 auto}
+  .cta{display:inline-block;margin:24px 8px 0;padding:14px 28px;border-radius:10px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700}
+  .cta.alt{background:transparent;border:1px solid var(--acc);color:var(--txt)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:40px 0}
+  .card{background:var(--card);border:1px solid #232a47;border-radius:14px;padding:20px}
+  .card h3{margin:0 0 8px}.card p{color:var(--mut);margin:0}
+  .price{font-size:34px;font-weight:800}.price small{font-size:15px;color:var(--mut);font-weight:400}
+  ol{color:var(--mut)}ol b{color:var(--txt)}
+  .note{color:var(--mut);font-size:14px;border-top:1px solid #232a47;padding-top:16px;margin-top:40px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Sua loja no Discord pronta e vendendo no Pix</h1>
+    <p class="sub">A gente monta seu servidor, configura o bot com seus produtos e o Pix cai direto na <b>sua</b> conta. Cliente pagou, a entrega chega na DM dele automaticamente. Sem você ficar online esperando comprovante.</p>
+    <!-- Trocar DEMO_URL pelo convite do servidor demo quando ele existir -->
+    <a class="cta" id="demoBtn" href="#" rel="noopener">Testar a demo ao vivo</a>
+    <a class="cta alt" href="#precos">Ver preços</a>
+  </header>
+
+  <div class="grid">
+    <div class="card"><h3>🛒 Loja com produtos</h3><p>Vitrine no servidor com botão de comprar. Você cadastra produto e preço em segundos.</p></div>
+    <div class="card"><h3>⚡ Pix automático</h3><p>Cobrança gerada na hora, confirmação automática do gateway. Nada de conferir print de comprovante.</p></div>
+    <div class="card"><h3>📩 Entrega por DM</h3><p>Pagou, entregou: código, link ou arquivo direto na DM do comprador, com registro do pedido.</p></div>
+    <div class="card"><h3>🎫 Ticket de suporte</h3><p>Canal privado por cliente pra dúvida e pós-venda, organizado e sem bagunça no servidor.</p></div>
+    <div class="card"><h3>🛡️ Anti-raid e anti-spam</h3><p>Alerta de rajada de entradas e remoção de spam de mensagens e menções.</p></div>
+    <div class="card"><h3>☁️ Hospedado 24/7</h3><p>O bot roda no nosso servidor, atualizado e monitorado. Você não instala nada nem entrega código pra ninguém.</p></div>
+  </div>
+
+  <h2>Como funciona</h2>
+  <ol>
+    <li><b>Demo e trial:</b> você testa a compra na demo e ganha 3 dias grátis no seu servidor.</li>
+    <li><b>Setup feito pra você:</b> montamos canais, cargos e painéis, cadastramos seus produtos e ligamos o Pix na sua conta.</li>
+    <li><b>Teste de compra real:</b> fazemos uma compra ponta a ponta pra provar Pix e entrega funcionando.</li>
+    <li><b>Vendendo:</b> mensalidade mantém o bot no ar; suporte de bug e configuração incluso.</li>
+  </ol>
+
+  <h2 id="precos">Preços</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Setup loja pronta</h3>
+      <div class="price">R$199 <small>único</small></div>
+      <p>Servidor organizado + bot configurado com sua identidade + produtos cadastrados + Pix na sua conta + teste de compra + 7 dias de ajustes.</p>
+    </div>
+    <div class="card">
+      <h3>Bot hospedado — Loja</h3>
+      <div class="price">R$24,90 <small>/mês</small></div>
+      <p>Loja, Pix automático, entrega por DM e ticket. Atualizações e monitoramento inclusos.</p>
+    </div>
+    <div class="card">
+      <h3>Bot hospedado — Completo</h3>
+      <div class="price">R$34,90 <small>/mês</small></div>
+      <p>Tudo do Loja + anti-raid e moderação. Pra servidor que já tem movimento.</p>
+    </div>
+  </div>
+  <p class="sub" style="text-align:left">Também fazemos bot sob medida em pacote fechado (a partir de R$149) e site de uma página da sua loja (R$550).</p>
+
+  <p class="note">O Pix das suas vendas cai direto na sua conta (Mercado Pago/Efí), a gente não custodia seu dinheiro. Sem promessa de venda: a ferramenta entrega, o tráfego é seu. Trial de 3 dias, sem cartão.</p>
+</div>
+<script>
+  // CONFIG: colar aqui o convite do servidor demo quando ele for criado.
+  const DEMO_URL = "";
+  const btn = document.getElementById('demoBtn');
+  if (DEMO_URL) { btn.href = DEMO_URL; }
+  else { btn.textContent = 'Demo em breve — chama no ticket'; btn.removeAttribute('href'); }
+</script>
+</body>
+</html>
